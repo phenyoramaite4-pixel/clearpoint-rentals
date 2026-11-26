@@ -1,0 +1,1157 @@
+/* =========================================================
+   CLEARPOINT TECHNOLOGIES
+   HOME PAGE
+   ========================================================= */
+
+.home-page {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #172b43;
+}
+
+/* =========================================================
+   CONTAINER
+   ========================================================= */
+
+.home-container {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.home-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #e8edf2;
+  backdrop-filter: blur(14px);
+}
+
+.home-nav {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+/* LOGO */
+
+.home-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #0b2545;
+  flex-shrink: 0;
+}
+
+.home-logo-mark {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0b2545;
+  color: #d6a84b;
+  border-radius: 8px;
+}
+
+.home-logo-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.home-logo-text small {
+  margin-top: 5px;
+  color: #16a085;
+  font-size: 8px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+/* NAVIGATION */
+
+.home-navigation {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.home-navigation a {
+  position: relative;
+  color: #4f6072;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.home-navigation a:hover,
+.home-navigation a.active {
+  color: #0b2545;
+}
+
+.home-navigation a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -9px;
+  height: 2px;
+  background: #d6a84b;
+  border-radius: 10px;
+}
+
+/* HEADER BUTTON */
+
+.home-header-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: 0 17px;
+  border-radius: 6px;
+  background: #0b2545;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+.home-header-button:hover {
+  background: #16a085;
+  transform: translateY(-1px);
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.home-hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+
+  background-image: url("../assets/hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 27, 51, 0.96) 0%,
+      rgba(7, 27, 51, 0.88) 38%,
+      rgba(7, 27, 51, 0.58) 67%,
+      rgba(7, 27, 51, 0.25) 100%
+    );
+}
+
+.home-hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+/* EYEBROW */
+
+.home-eyebrow,
+.home-section-eyebrow {
+  display: inline-block;
+  color: #d6a84b;
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.home-eyebrow {
+  margin-bottom: 22px;
+}
+
+/* HERO HEADING */
+
+.home-hero h1 {
+  max-width: 720px;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(46px, 6vw, 78px);
+  line-height: 0.99;
+  letter-spacing: -3px;
+  font-weight: 800;
+}
+
+.home-hero h1 span {
+  color: #d6a84b;
+}
+
+/* HERO DESCRIPTION */
+
+.home-hero p {
+  max-width: 570px;
+  margin: 25px 0 30px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* HERO BUTTONS */
+
+.home-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+.home-gold-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  min-height: 47px;
+  padding: 0 20px;
+
+  background: #d6a84b;
+  color: #0b2545;
+
+  border-radius: 6px;
+  text-decoration: none;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  transition: all 0.25s ease;
+}
+
+.home-gold-button:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+
+.home-outline-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 47px;
+  padding: 0 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 6px;
+
+  background: rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  transition: all 0.25s ease;
+}
+
+.home-outline-button:hover {
+  background: #ffffff;
+  color: #0b2545;
+}
+
+/* =========================================================
+   HERO SEARCH CARD
+   ========================================================= */
+
+.home-search-card {
+  width: min(680px, 100%);
+  margin-top: 38px;
+
+  padding: 17px 19px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 8px;
+
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.2);
+}
+
+.home-search-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.home-search-heading svg {
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+
+  border-radius: 7px;
+
+  background: #eaf7f4;
+  color: #16a085;
+}
+
+.home-search-heading div {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-search-heading strong {
+  color: #0b2545;
+  font-size: 12px;
+}
+
+.home-search-heading span {
+  margin-top: 4px;
+  color: #7a8795;
+  font-size: 10px;
+}
+
+.home-search-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  color: #16a085;
+  text-decoration: none;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  white-space: nowrap;
+}
+
+.home-search-action:hover {
+  color: #0b2545;
+}
+
+/* =========================================================
+   TRUST BAR
+   ========================================================= */
+
+.home-trust-bar {
+  background: #0b2545;
+}
+
+.trust-grid {
+  min-height: 88px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+
+  gap: 20px;
+}
+
+.trust-grid > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.trust-grid svg {
+  flex-shrink: 0;
+  color: #d6a84b;
+}
+
+.trust-grid span {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* =========================================================
+   GENERAL SECTION
+   ========================================================= */
+
+.home-section {
+  padding: 95px 0;
+}
+
+.home-section-eyebrow {
+  margin-bottom: 15px;
+}
+
+/* =========================================================
+   INTRODUCTION
+   ========================================================= */
+
+.home-introduction {
+  background: #ffffff;
+}
+
+.introduction-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 85px;
+  align-items: start;
+}
+
+.introduction-grid h2 {
+  margin: 0;
+  color: #0b2545;
+
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.introduction-grid > div:last-child {
+  padding-top: 12px;
+}
+
+.introduction-grid p {
+  margin: 0 0 17px;
+
+  color: #6c7b8b;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  margin-top: 7px;
+
+  color: #16a085;
+  text-decoration: none;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.text-link:hover {
+  color: #0b2545;
+}
+
+/* =========================================================
+   SERVICES
+   ========================================================= */
+
+.home-services {
+  background: #f6f8fa;
+}
+
+.home-section-heading {
+  margin-bottom: 45px;
+
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.home-section-heading h2 {
+  max-width: 580px;
+  margin: 0;
+
+  color: #0b2545;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+}
+
+.home-section-heading > p {
+  max-width: 390px;
+  margin: 0;
+
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* SERVICE GRID */
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  min-height: 315px;
+
+  padding: 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5ebef;
+  border-radius: 9px;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(22, 160, 133, 0.25);
+  box-shadow: 0 20px 45px rgba(11, 37, 69, 0.09);
+}
+
+.service-icon {
+  width: 49px;
+  height: 49px;
+
+  margin-bottom: 23px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+
+  background: #eaf7f4;
+  color: #16a085;
+}
+
+.service-number {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #d6a84b;
+
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.service-card h3 {
+  margin: 0 0 12px;
+
+  color: #0b2545;
+  font-size: 18px;
+}
+
+.service-card p {
+  margin: 0 0 21px;
+
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.service-card > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #16a085;
+  text-decoration: none;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.service-card > a:hover {
+  color: #0b2545;
+}
+
+/* =========================================================
+   FEATURED ROOMS
+   ========================================================= */
+
+.room-preview {
+  background: #ffffff;
+}
+
+.room-heading {
+  align-items: center;
+}
+
+.preview-room-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.preview-room-card {
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #e4e9ee;
+  border-radius: 9px;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.preview-room-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 42px rgba(11, 37, 69, 0.1);
+}
+
+/* ROOM IMAGE */
+
+.preview-room-image {
+  position: relative;
+  height: 270px;
+  overflow: hidden;
+}
+
+.preview-room-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.45s ease;
+}
+
+.preview-room-card:hover .preview-room-image img {
+  transform: scale(1.04);
+}
+
+.preview-room-image > span {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+
+  padding: 6px 9px;
+
+  background: #d6a84b;
+  color: #0b2545;
+
+  border-radius: 4px;
+
+  font-size: 8px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ROOM CONTENT */
+
+.preview-room-content {
+  padding: 21px;
+}
+
+.preview-room-location {
+  margin-bottom: 7px;
+
+  color: #16a085;
+
+  font-size: 9px;
+  font-weight: 900;
+
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+}
+
+.preview-room-content h3 {
+  margin: 0 0 12px;
+
+  color: #0b2545;
+  font-size: 18px;
+}
+
+.preview-room-price {
+  color: #0b2545;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.preview-room-price small {
+  color: #7b8997;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.preview-room-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  margin-top: 17px;
+
+  color: #16a085;
+  text-decoration: none;
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.preview-room-link:hover {
+  color: #0b2545;
+}
+
+/* =========================================================
+   LANDLORD SECTION
+   ========================================================= */
+
+.home-landlord-section {
+  padding: 0;
+
+  background: #0b2545;
+}
+
+.landlord-panel {
+  min-height: 520px;
+
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: stretch;
+  gap: 0;
+}
+
+.landlord-panel-content {
+  padding: 85px 60px 85px 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.landlord-panel-content .home-section-eyebrow {
+  color: #d6a84b;
+}
+
+.landlord-panel-content h2 {
+  max-width: 570px;
+  margin: 0 0 20px;
+
+  color: #ffffff;
+
+  font-size: clamp(34px, 4vw, 54px);
+  line-height: 1.04;
+  letter-spacing: -2px;
+}
+
+.landlord-panel-content p {
+  max-width: 560px;
+  margin: 0 0 28px;
+
+  color: rgba(255, 255, 255, 0.68);
+
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.landlord-panel-image {
+  min-height: 520px;
+  overflow: hidden;
+}
+
+.landlord-panel-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+/* =========================================================
+   FINAL CTA
+   ========================================================= */
+
+.home-final-cta {
+  padding: 90px 0;
+
+  background: #f6f8fa;
+}
+
+.final-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.final-cta-inner h2 {
+  margin: 0;
+
+  color: #0b2545;
+
+  font-size: clamp(32px, 4vw, 50px);
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+}
+
+.final-cta-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.home-light-button {
+  min-height: 47px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 20px;
+
+  border: 1px solid #d8e0e7;
+  border-radius: 6px;
+
+  background: #ffffff;
+  color: #0b2545;
+
+  text-decoration: none;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  transition: all 0.25s ease;
+}
+
+.home-light-button:hover {
+  border-color: #0b2545;
+  background: #0b2545;
+  color: #ffffff;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.home-footer {
+  background: #071b33;
+  color: #ffffff;
+
+  padding: 65px 0 24px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 50px;
+
+  padding-bottom: 45px;
+}
+
+/* FOOTER LOGO */
+
+.footer-logo {
+  display: inline-flex;
+  flex-direction: column;
+
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-logo span {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+
+.footer-logo small {
+  margin-top: 4px;
+
+  color: #16a085;
+
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.footer-grid > div:first-child p {
+  max-width: 310px;
+  margin: 17px 0 0;
+
+  color: rgba(255, 255, 255, 0.5);
+
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* FOOTER COLUMNS */
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-column h4 {
+  margin: 0 0 17px;
+
+  color: #ffffff;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+}
+
+.footer-column a {
+  width: fit-content;
+
+  margin-bottom: 10px;
+
+  color: rgba(255, 255, 255, 0.5);
+
+  text-decoration: none;
+
+  font-size: 11px;
+}
+
+.footer-column a:hover {
+  color: #d6a84b;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+  padding-top: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  color: rgba(255, 255, 255, 0.32);
+
+  font-size: 9px;
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 1050px) {
+  .home-navigation {
+    gap: 16px;
+  }
+
+  .home-navigation a {
+    font-size: 11px;
+  }
+
+  .home-header-button {
+    display: none;
+  }
+
+  .introduction-grid {
+    gap: 50px;
+  }
+
+  .service-grid,
+  .preview-room-grid {
+    gap: 16px;
+  }
+
+  .landlord-panel-content {
+    padding-right: 40px;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 760px) {
+  .home-nav {
+    min-height: 68px;
+  }
+
+  .home-navigation {
+    display: none;
+  }
+
+  .home-logo-text {
+    font-size: 14px;
+  }
+
+  .home-logo-mark {
+    width: 39px;
+    height: 39px;
+  }
+
+  .home-header-button {
+    display: inline-flex;
+    min-height: 38px;
+    padding: 0 13px;
+    font-size: 9px;
+  }
+
+  /* HERO */
+
+  .home-hero {
+    min-height: 650px;
+  }
+
+  .home-hero-content {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .home-hero h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .home-hero p {
+    font-size: 13px;
+  }
+
+  .home-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-gold-button,
+  .home-outline-button {
+    width: 100%;
+  }
+
+  .home-search-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .home-search-action {
+    align-self: flex-end;
+  }
+
+  /* TRUST */
+
+  .trust-grid {
+    grid-template-columns: 1fr 1fr;
+    padding: 20px 0;
+  }
+
+  .trust-grid > div {
+    align-items: flex-start;
+  }
+
+  /* SECTIONS */
+
+  .home-section {
+    padding: 70px 0;
+  }
+
+  .introduction-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .introduction-grid h2 {
+    font-size: 38px;
+  }
+
+  .home-section-heading {
+    display: block;
+  }
+
+  .home-section-heading > p {
+    margin-top: 18px;
+  }
+
+  /* SERVICES */
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* ROOMS */
+
+  .preview-room-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-room-image {
+    height: 250px;
+  }
+
+  /* LANDLORD */
+
+  .landlord-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .landlord-panel-content {
+    padding: 70px 0;
+  }
+
+  .landlord-panel-image {
+    min-height: 330px;
+  }
+
+  /* FINAL CTA */
+
+  .final-cta-inner {
+    display: block;
+  }
+
+  .final-cta-buttons {
+    margin-top: 28px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .final-cta-buttons .home-gold-button,
+  .final-cta-buttons .home-light-button {
+    width: 100%;
+  }
+
+  /* FOOTER */
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 25px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-container {
+    width: min(92%, 1180px);
+  }
+
+  .home-hero h1 {
+    font-size: 42px;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
